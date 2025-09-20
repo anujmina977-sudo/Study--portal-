@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Study Portal Classes 9-12</title>
+<style>
+body {font-family: Arial, sans-serif; margin:0; padding:0; background:#f9f9f9;}
+header {background:#4CAF50; color:white; padding:20px; text-align:center;}
+section {padding:20px; text-align:center;}
+h2 {color:#333;}
+.class-section {margin-bottom:40px; background:#e8f5e9; padding:15px; border-radius:10px;}
+.subject-links a {display:inline-block; margin:5px; padding:10px 15px; background:#4CAF50; color:white; text-decoration:none; border-radius:5px;}
+.subject-links a:hover {background:#45a049;}
+footer {background:#333; color:white; text-align:center; padding:15px; margin-top:20px;}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Study Portal: Classes 9 to 12</h1>
+<p>Access PDFs for all subjects from Class 9 to 12</p>
+</header>
+
+<section>
+
+<!-- Class 9 -->
+<div class="class-section">
+<h2>Class 9</h2>
+<div class="subject-links">
+<a href="https://www.cuemath.com/ncert-solutions/class-9-maths/"/target="_blank">Math PDF</a>
+<a href="https://allen.in/ncert-solutions/class-9-science" target="_blank">Science PDF</a>
+<a href="https://www.doubtnut.com/class-9/english" target="_blank">English PDF</a>
+</div>
+</div>
+
+<!-- Class 10 -->
+<div class="class-section">
+<h2>Class 10</h2>
+<div class="subject-links">
+<a href="https://allen.in/ncert-solutions/class-10-maths" target="_blank">Math PDF</a>
+<a href="https://allen.in/ncert-solutions/class-10-science" target="_blank">Science PDF</a>
+<a href="https://allen.in/ncert-solutions/class-10-english" target="_blank">English PDF</a>
+<a href="https://allen.in/ncert-solutions/class-10-social-science" target="_blank"
+  >Social science PDF</a>
+</div>
+</div>
+
+</section>
+
+<footer>
+<p>© 2025 Study Portal - Classes 9 to 12</p>
+</footer>
+
+</body>
+</html>
